@@ -10,6 +10,12 @@ function App() {
   return (
     <>
       <h1>Hola Mundo</h1>
+      <div className="fex">
+        <ul>
+          <li>Nombre: Gary Guzman</li>
+          <li>Hoobie: Jugar</li>
+        </ul>
+      </div>
     </>
   )
 }
